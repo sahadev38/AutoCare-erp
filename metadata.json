@@ -1,0 +1,6 @@
+{
+  "name": "GadiCare ERP",
+  "description": "Excel-native automotive workshop, spare parts center, washing center, roadside breakdown service, POS billing, accounting, and multi-role ERP.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
